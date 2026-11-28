@@ -1,0 +1,6 @@
+model_a,model_b,p_value,significant_005
+NB,SVM,1.0,False
+SVM,LSTM (learned),0.2665205258050106,False
+NB,LSTM (learned),0.32610945202048924,False
+LSTM (learned),LSTM (GloVe),1.0,False
+SVM,LSTM (GloVe),0.3908282308519907,False

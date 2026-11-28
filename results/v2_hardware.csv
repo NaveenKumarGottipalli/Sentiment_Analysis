@@ -1,0 +1,6 @@
+,value
+python,3.13.16
+platform,Linux-6.6.159+-x86_64-with-glibc2.39
+cpu_count,2
+sklearn,1.6.1
+tensorflow,2.21.0

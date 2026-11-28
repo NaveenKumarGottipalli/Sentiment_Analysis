@@ -1,0 +1,31 @@
+source,label,text,has_negation,has_contrast,word_len
+imdb,1,"The characters are interesting, even if a bit predictable.  ",False,False,9
+yelp,0,"Now the burgers aren't as good, the pizza which used to be amazing is doughy and flavorless.",False,False,17
+amazon,1,Just what I wanted.,False,False,4
+yelp,1,"This place is like Chipotle, but BETTER.",False,True,7
+imdb,1,A film not easily forgotten.  ,True,False,5
+amazon,1,Also makes it easier to hold on to.,False,False,8
+yelp,1,Now this dish was quite flavourful.,False,False,6
+imdb,1,It was clear that she had the range and ability to pull off this part.  ,False,False,15
+imdb,1,Kieslowski never ceases to amaze me.  ,True,False,6
+amazon,0,I tried talking real loud but shouting on the telephone gets old and I was still told it wasn't great.,False,True,20
+imdb,1,Anne Heche was utterly convincing.  ,False,False,5
+yelp,0,It was packed!!,False,False,3
+imdb,0,"Artless camera-work endlessly presents us with the ugliest setting imaginable, i.e.  ",False,False,11
+imdb,1,Not too screamy not to masculine but just right.  ,True,True,9
+yelp,1,Go To Place for Gyros.,False,False,5
+amazon,1,The delivery was on time.,False,False,5
+imdb,0,"One more thing: I can tolerate political incorrectness very well, I'm all for artistic freedom and suspension of disbelief, but the Slavic female character was just too much.  ",False,True,28
+yelp,1,"Not a weekly haunt, but definitely a place to come back to every once in a while.",True,True,17
+yelp,1,"The wontons were thin, not thick and chewy, almost melt in your mouth.",True,False,13
+amazon,1,Gets a signal when other Verizon phones won't.,False,False,8
+imdb,1,"Some applause should be given to the ""prelude"" however.  ",False,True,9
+amazon,0,"I have this phone and it is a thorn in my side, I really abhor it.",False,False,16
+yelp,0,I'm super pissd.,False,False,3
+amazon,1,I was able to do voice dialing in the car with no problem.,True,False,13
+yelp,0,very tough and very short on flavor!,False,False,7
+amazon,0,"My experience was terrible..... This was my fourth bluetooth headset, and while it was much more comfortable than my last Jabra (which I HATED!!!",False,False,24
+yelp,0,The server was very negligent of our needs and made us feel very unwelcome... I would not suggest this place!,True,False,20
+imdb,1,"Garbo, who showed right off the bat that her talents could carry over from the silent era (I wanted to see some of her silent work, but Netflix doesn't seem to be stocking them.  ",False,True,34
+amazon,1,Much less than the jawbone I was going to replace it with.,False,False,12
+yelp,0,The waiter wasn't helpful or friendly and rarely checked on us.,False,False,11
